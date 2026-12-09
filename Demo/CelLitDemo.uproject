@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "",
+  "Category": "Rendering",
+  "Description": "CelLit v0.1 Developer Preview - Light, Optics and Radiance",
+  "Plugins": [
+    {
+      "Name": "CelLitTools",
+      "Enabled": true
+    },
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EnhancedInput",
+      "Enabled": false
+    },
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
+    }
+  ]
+}

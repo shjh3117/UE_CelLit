@@ -1,0 +1,9 @@
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Build/
+/.vs/
+/.vscode/
+*.sln
+*.VC.db

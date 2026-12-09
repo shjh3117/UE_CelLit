@@ -1,3 +1,22 @@
+# CelLit
+
+An independently developed real-time stylized rendering project.
+
+## CelLit v0.1 Developer Preview
+
+The next-generation CelLit is an independent renderer integrated with a source-built Unreal Engine, rather than the earlier material/shader plugin. The initial desktop demo showcases direction-group lighting, ray-query shadows, deterministic reflection/refraction, mesh GI and live editor workflows.
+
+![Actual CelLit Gallery game view](Demo/Screenshots/gallery.png)
+
+[Demo project, engine requirements, controls, screenshots and validation](Demo/README.md)
+
+The new demo targets the specified CelLit UE 5.8.4 engine fork. It is not compatible with a stock Launcher editor and is not yet a packaged release. Modified engine source is maintained separately.
+
+---
+
+## Legacy plugin (UE 5.7.x)
+
+The following original documentation describes the earlier plugin, preserved separately from the source-engine demo.
 An individually developed project focusing on stylized rendering.
 
 # **Custom stylized shader plugin for Unreal Engine 5.7.x**

@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-09 KST",
+  "engine": "UE 5.8.4 / CelLit ca019b62322db28da9b1cc3cd19d7536bb853e8b",
+  "hardware": "RTX 5060 Ti, Windows, D3D12 SM6",
+  "standalone": {
+    "gallery": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=36 gpuInstances=45 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=45 meshes=41 explicitMaterials=36 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "light-lab": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=28 gpuInstances=34 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=34 meshes=30 explicitMaterials=28 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "optics-lab": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=32 gpuInstances=42 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=42 meshes=38 explicitMaterials=32 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "shadow-visibility": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=28 gpuInstances=34 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=34 meshes=30 explicitMaterials=28 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "mesh-gi": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=32 gpuInstances=42 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=42 meshes=38 explicitMaterials=32 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "optical-contribution": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=32 gpuInstances=42 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=42 meshes=38 explicitMaterials=32 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "optics-disabled": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=32 gpuInstances=42 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=42 meshes=38 explicitMaterials=32 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    },
+    "gi-disabled": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "markers": [
+        "game inline scene nativeInstances=32 gpuInstances=42 metadata=1",
+        "surface pass rayQuery=1 hitAttributes=1 instanceSlots=42 meshes=38 explicitMaterials=32 lights=2",
+        "game viewport frame executed selection=0 editorPrimitives=0",
+        "independent bootstrap frame executed"
+      ],
+      "clean_exit": true
+    }
+  },
+  "optics_toggle": {
+    "changed_pixels_gt_3": 229131,
+    "mean_absolute_rgb_difference": 5.224556
+  },
+  "gi_toggle": {
+    "changed_pixels_gt_3": 414596,
+    "mean_absolute_rgb_difference": 4.337636
+  },
+  "shadow_pixels": {
+    "occluded_black": 134709,
+    "visible_white": 318655
+  },
+  "editor": {
+    "checks": [
+      "PERSISTENT_ENABLE",
+      "SETTINGS_UI",
+      "GALLERY_LOADED",
+      "LIT_VIEW",
+      "SAVED_OPTICAL_COMPONENT",
+      "CAPTURE_gallery",
+      "GALLERY_PICK",
+      "CAPTURE_selected",
+      "LIVE_OPAQUE",
+      "CAPTURE_opaque",
+      "LIVE_GLASS_RESTORE",
+      "CAPTURE_glass",
+      "PIE_WORLD",
+      "PIE_CAPTURE",
+      "LIT_VIEW",
+      "LIGHT_LAB_LOAD",
+      "LIT_VIEW",
+      "OPTICS_LAB_LOAD",
+      "LIT_VIEW",
+      "GALLERY_RETURN",
+      "LIT_VIEW"
+    ],
+    "resolution": [
+      1706,
+      776
+    ],
+    "optical_property": {
+      "changed_pixels_gt_3": 106270,
+      "mean_absolute_rgb_difference": 10.38146
+    },
+    "pie_restore": {
+      "changed_pixels_gt_3": 0,
+      "mean_absolute_rgb_difference": 0.0
+    },
+    "gallery_return": {
+      "changed_pixels_gt_3": 0,
+      "mean_absolute_rgb_difference": 0.0
+    },
+    "clean_exit": true
+  },
+  "keyboard": {
+    "verified": [
+      "5 ray visibility",
+      "1 final",
+      "G GI off/on",
+      "O optics off/on",
+      "K Light Lab",
+      "L Optics Lab",
+      "J Gallery"
+    ],
+    "clean_exit": true
+  },
+  "asset_counts": {
+    ".umap": 3,
+    ".uasset": 37
+  }
+}
