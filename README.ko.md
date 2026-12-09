@@ -4,7 +4,7 @@
 
 [English](README.md) | 한국어
 
-## CelLit v0.1 Developer Preview
+## CelLit — Experimental Demo (WIP)
 
 새로운 CelLit은 기존 머티리얼·셰이더 플러그인과 달리, 소스 빌드한 Unreal Engine에 통합된 독립 렌더러입니다. 초기 데스크톱 데모에서는 방향별 광원 그룹, Ray Query 그림자, 결정론적 반사·굴절, Mesh GI 및 실시간 에디터 작업 흐름을 체험할 수 있습니다.
 
@@ -12,7 +12,9 @@
 
 [데모 프로젝트, 엔진 요구 사항, 조작법, 스크린샷 및 검증 결과](Demo/README.ko.md)
 
-새로운 데모는 지정된 CelLit UE 5.8.4 엔진 포크를 사용합니다. Epic Games Launcher의 기본 에디터와 호환되지 않으며, 아직 패키징된 게임 형태의 릴리스는 아닙니다. 수정된 엔진 소스는 별도 저장소에서 관리합니다.
+현재 개발 결과를 공유하고 렌더러를 직접 체험할 수 있도록 임시 공개하는 실험적 데모입니다. Developer Preview, 정식 버전 릴리스 또는 패키징된 게임이 아닙니다. 기능과 호환성은 개발 과정에서 변경될 수 있습니다.
+
+지정된 CelLit UE 5.8.4 엔진 포크의 develop 브랜치를 사용합니다. Epic Games Launcher의 기본 에디터와 호환되지 않습니다. 수정된 엔진 소스는 별도 저장소에서 관리합니다.
 
 ### 플랫폼 검증 현황
 

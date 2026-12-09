@@ -19,7 +19,7 @@ shapes = {name: unreal.load_asset(f"/Engine/BasicShapes/{name}.{name}")
           for name in ("Cube", "Sphere", "Cylinder", "Cone", "Plane")}
 assert all(shapes.values())
 
-# Colors are deliberately subdued linear values because v0.1 has no tonemapper.
+# Colors are deliberately subdued linear values because the experimental demo has no tonemapper.
 # Secondary uniform data matches the actual UE material on each mesh.
 palette = {
     "Ivory": ((.71,.66,.56),0,.82,0,1.5,0,(0,0,0)),

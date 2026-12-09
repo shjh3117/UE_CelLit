@@ -2,7 +2,7 @@
   "FileVersion": 3,
   "EngineAssociation": "",
   "Category": "Rendering",
-  "Description": "CelLit v0.1 Developer Preview - Light, Optics and Radiance",
+  "Description": "CelLit Experimental Demo (WIP) - Light, Optics and Radiance",
   "Plugins": [
     {
       "Name": "CelLitTools",

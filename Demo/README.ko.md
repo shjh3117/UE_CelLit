@@ -1,17 +1,19 @@
-# CelLit v0.1 — Developer Preview 데모
+# CelLit — Experimental Demo (WIP)
 
 [English](README.md) | 한국어
 
 **Light / Optics / Radiance**
 
-독립 CelLit 렌더러를 체험하고 직접 편집할 수 있는 소규모 데스크톱 Unreal Engine 쇼케이스입니다. 이전 UE 5.7 머티리얼·셰이더 플러그인이 아니라 소스 엔진 기반 개발자 프리뷰이며, 패키징된 게임은 아닙니다.
+독립 CelLit 렌더러를 체험하고 직접 편집할 수 있는 소규모 데스크톱 Unreal Engine 쇼케이스입니다. 이전 UE 5.7 머티리얼·셰이더 플러그인이 아니라 현재 개발 중인 소스 엔진 기반 임시 공개 데모입니다.
+
+현재 정식 CelLit 버전, Developer Preview 릴리스 또는 패키징된 게임은 제공하지 않습니다. 개발 결과를 공유하고 관심 있는 개발자가 직접 실행해 보는 것이 목적이며, 기능과 호환성은 개발 과정에서 변경될 수 있습니다.
 
 ![Gallery — CelLit 실제 게임 뷰포트](Screenshots/gallery.png)
 
 ## 요구 사항 및 설치
 
 - Windows, D3D12 SM6, 하드웨어 레이트레이싱과 인라인 삼각형 충돌 처리를 지원하는 GPU 및 드라이버. GeForce RTX 5060 Ti에서 검증했습니다.
-- UE 5.8.4 기반 CelLit 소스 엔진: **feature/renderer** 브랜치의 [ca019b62322db28da9b1cc3cd19d7536bb853e8b](https://github.com/shjh3117/UnrealEngine/commit/ca019b62322db28da9b1cc3cd19d7536bb853e8b) 커밋.
+- UE 5.8.4 기반 CelLit 소스 엔진: **develop** 브랜치의 [ca019b62322db28da9b1cc3cd19d7536bb853e8b](https://github.com/shjh3117/UnrealEngine/commit/ca019b62322db28da9b1cc3cd19d7536bb853e8b) 커밋.
 - 엔진 빌드에 필요한 Visual Studio 2022 C++ 빌드 도구 및 Windows SDK.
 
 이 데모 저장소에는 수정된 Unreal Engine 소스나 에디터 바이너리가 포함되어 있지 않습니다. Unreal Engine 소스 접근 방법은 [Epic Games 공식 GitHub 소스 접근 안내](https://www.unrealengine.com/ue-on-github)를 참고하세요.
@@ -21,7 +23,7 @@
 지정된 CelLit 엔진 커밋을 엔진 README에 따라 빌드합니다. 새 엔진 체크아웃에서 실행하는 예시는 다음과 같습니다.
 
 ```powershell
-git clone --branch feature/renderer --single-branch https://github.com/shjh3117/UnrealEngine.git
+git clone --branch develop --single-branch https://github.com/shjh3117/UnrealEngine.git
 Set-Location UnrealEngine
 git checkout ca019b62322db28da9b1cc3cd19d7536bb853e8b
 .\Setup.bat
@@ -162,7 +164,7 @@ python Scripts\CaptureDemo.py --editor "C:\Path\To\UnrealEngine\Engine\Binaries\
 
 ## 현재 제한 사항
 
-이 데모는 Composition과 모바일 단계 이전에 공개하는 것을 목표로 한 초기 기술 프리뷰입니다.
+이 데모는 Composition과 모바일 단계 이전에 개발 현황을 공유하기 위한 실험적 임시 공개본입니다.
 
 완전한 톤 매핑, 색 관리, AA, 대기 산란, 안개, HDR 표시 및 UE 전체 후처리 체인이 적용되지 않은 실험적 CelLit 출력을 사용합니다. 일부 광학 경계, 보조 광선의 노멀, Roughness 추정에는 근사가 사용됩니다.
 

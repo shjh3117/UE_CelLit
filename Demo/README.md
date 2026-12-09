@@ -1,17 +1,19 @@
-# CelLit v0.1 — Developer Preview Demo
+# CelLit — Experimental Demo (WIP)
 
 English | [한국어](README.ko.md)
 
 **Light / Optics / Radiance**
 
-A small, editable desktop Unreal Engine showcase of the independent CelLit renderer. This is the source-engine developer preview, not the earlier 5.7 material/shader plugin and not a packaged game.
+A small, editable desktop Unreal Engine showcase of the independent CelLit renderer. This is an informal public work-in-progress demo, not the earlier 5.7 material/shader plugin.
+
+There is no formal CelLit version, Developer Preview release, or packaged game at this stage. The purpose is to share development progress and let interested developers try the current implementation. Features and compatibility may change.
 
 ![Gallery — actual CelLit game viewport](Screenshots/gallery.png)
 
 ## Requirements and setup
 
 - Windows, D3D12 SM6, a GPU/driver with hardware ray tracing and inline triangle-hit support. Verified on GeForce RTX 5060 Ti.
-- CelLit source engine based on UE 5.8.4, **feature/renderer** at commit [ca019b62322db28da9b1cc3cd19d7536bb853e8b](https://github.com/shjh3117/UnrealEngine/commit/ca019b62322db28da9b1cc3cd19d7536bb853e8b).
+- CelLit source engine based on UE 5.8.4, **develop** at commit [ca019b62322db28da9b1cc3cd19d7536bb853e8b](https://github.com/shjh3117/UnrealEngine/commit/ca019b62322db28da9b1cc3cd19d7536bb853e8b).
 - Visual Studio 2022 C++ build tools and the appropriate Windows SDK if building the engine.
 
 This demo repository contains no modified Unreal Engine source or editor binaries. For Unreal Engine source access, follow the [official Epic Games Unreal Engine on GitHub guide](https://www.unrealengine.com/ue-on-github).
@@ -19,7 +21,7 @@ This demo repository contains no modified Unreal Engine source or editor binarie
 Build the pinned source engine according to its README. For example, in a new authorized engine checkout:
 
 ```powershell
-git clone --branch feature/renderer --single-branch https://github.com/shjh3117/UnrealEngine.git
+git clone --branch develop --single-branch https://github.com/shjh3117/UnrealEngine.git
 Set-Location UnrealEngine
 git checkout ca019b62322db28da9b1cc3cd19d7536bb853e8b
 .\Setup.bat
@@ -138,6 +140,6 @@ python Scripts\CaptureDemo.py --editor "C:\Path\To\UnrealEngine\Engine\Binaries\
 
 ## Current limitations
 
-This deliberately precedes the Composition and mobile milestones. Output is the raw experimental CelLit preview without complete tone mapping, color management, AA, atmospheric scattering, fog, HDR presentation or all UE postprocessing. Some optical edges/secondary normals and roughness estimates are approximate. GI is sampled per frame, secondary-ray materials remain uniform per mesh, and full material graph evaluation at secondary hits is not implemented. Native translucency, Nanite, Substrate, complex dynamic meshes, Android/Quest 3 engine runtime and XR are outside this demo's support envelope. Preview/capture fallback may use stock UE, and full interactive tool coverage is not established. This project has not been packaged or independently tested on another user's machine.
+This experimental public demo deliberately precedes the Composition and mobile milestones. Output is the raw experimental CelLit preview without complete tone mapping, color management, AA, atmospheric scattering, fog, HDR presentation or all UE postprocessing. Some optical edges/secondary normals and roughness estimates are approximate. GI is sampled per frame, secondary-ray materials remain uniform per mesh, and full material graph evaluation at secondary hits is not implemented. Native translucency, Nanite, Substrate, complex dynamic meshes, Android/Quest 3 engine runtime and XR are outside this demo's support envelope. Preview/capture fallback may use stock UE, and full interactive tool coverage is not established. This project has not been packaged or independently tested on another user's machine.
 
 Do not redistribute engine source or editor binaries outside their applicable Unreal Engine licensing permissions. The original project license is in the repository root; the engine assets/runtime remain subject to their own terms.

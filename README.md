@@ -4,7 +4,7 @@ An independently developed real-time stylized rendering project.
 
 English | [한국어](README.ko.md)
 
-## CelLit v0.1 Developer Preview
+## CelLit — Experimental Demo (WIP)
 
 The next-generation CelLit is an independent renderer integrated with a source-built Unreal Engine, rather than the earlier material/shader plugin. The initial desktop demo showcases direction-group lighting, ray-query shadows, deterministic reflection/refraction, mesh GI and live editor workflows.
 
@@ -12,7 +12,9 @@ The next-generation CelLit is an independent renderer integrated with a source-b
 
 [Demo project, engine requirements, controls, screenshots and validation](Demo/README.md)
 
-The new demo targets the specified CelLit UE 5.8.4 engine fork. It is not compatible with a stock Launcher editor and is not yet a packaged release. Modified engine source is maintained separately.
+This is an informal, work-in-progress public demo for sharing current development and trying the renderer. It is not a Developer Preview, a formal versioned release, or a packaged game. Features and compatibility may change without notice.
+
+The demo targets the specified CelLit UE 5.8.4 engine fork on the develop branch. It is not compatible with a stock Launcher editor. Modified engine source is maintained separately.
 
 ### Platform validation
 
