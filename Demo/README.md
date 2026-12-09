@@ -1,5 +1,7 @@
 # CelLit v0.1 — Developer Preview Demo
 
+English | [한국어](README.ko.md)
+
 **Light / Optics / Radiance**
 
 A small, editable desktop Unreal Engine showcase of the independent CelLit renderer. This is the source-engine developer preview, not the earlier 5.7 material/shader plugin and not a packaged game.
@@ -12,7 +14,7 @@ A small, editable desktop Unreal Engine showcase of the independent CelLit rende
 - CelLit source engine based on UE 5.8.4, **feature/renderer** at commit [ca019b62322db28da9b1cc3cd19d7536bb853e8b](https://github.com/shjh3117/UnrealEngine/commit/ca019b62322db28da9b1cc3cd19d7536bb853e8b).
 - Visual Studio 2022 C++ build tools and the appropriate Windows SDK if building the engine.
 
-This public demo contains no modified Unreal Engine source or editor binaries. To obtain the required engine, first follow the [Epic Games Unreal Engine on GitHub guide](https://www.unrealengine.com/ue-on-github), link your GitHub and Epic accounts, and obtain access to the EpicGames organization. Check that you can open the [CelLit engine fork](https://github.com/shjh3117/UnrealEngine/tree/feature/renderer). Epic organization access is required but fork access for another account has not yet been independently verified; you may need additional permission.
+This demo repository contains no modified Unreal Engine source or editor binaries. For Unreal Engine source access, follow the [official Epic Games Unreal Engine on GitHub guide](https://www.unrealengine.com/ue-on-github).
 
 Build the pinned source engine according to its README. For example, in a new authorized engine checkout:
 
@@ -91,6 +93,33 @@ The Light Lab ray visibility view contained 134,709 black and 318,655 white pixe
 
 [Detailed measured results](Scripts/results.json).
 
+## Quest 3 Native Vulkan validation
+
+| Platform | Status |
+|---|---|
+| Windows / D3D12 SM6 | Unreal Engine demo verified |
+| Meta Quest 3 / Vulkan | Core rendering algorithms verified on-device |
+| Quest 3 / Unreal Engine Android | Engine integration planned |
+| OpenXR | Planned |
+
+CelLit's core rendering algorithms, including two-tone shading, hardware ray tracing, reflection, refraction, and mesh GI, have been validated on Meta Quest 3 (Adreno 740) using native Vulkan. Unreal Engine Android and OpenXR integration is planned.
+
+![Actual Quest 3 GPU output: final shading, optics disabled, mesh GI and ray visibility](Screenshots/quest3-native-comparison.png)
+
+*Actual GPU readback from Quest 3, Android 14. Each panel is a 256 × 144 native Vulkan render enlarged for comparison. The native test adapts the pinned CelLit surface shader math to a small seven-instance triangle-mesh scene; it is not an Unreal Engine APK or a headset-display capture.*
+
+| On-device check | Result |
+|---|---|
+| BLAS / TLAS, known ray hit and miss | PASS |
+| Direction-group lighting, Fresnel and total internal reflection | PASS |
+| Valid mesh GI records | 7 / 7 |
+| Optics enabled vs disabled (max RGB delta > 3) | 22,617 changed pixels |
+| Mesh GI enabled vs disabled (max RGB delta > 3) | 22,818 changed pixels |
+| Ray visibility | 6,513 occluded black / 16,305 visible white pixels |
+| Repeated float4 output buffer | Bit-identical |
+
+[Quest 3 native test results](Scripts/quest3-native-results.json). These results demonstrate shader portability on the tested GPU, not full Unreal Engine Android support or a frame-rate benchmark. The current Android engine integration, demo APK, stereo rendering and OpenXR remain unverified.
+
 ## Reproduce and regenerate
 
 The .umap and .uasset files are included, so regeneration is not required to play. The authored assets are simple material graphs, original bitmap signage and arrangements of engine-provided BasicShapes references. No copied engine mesh files or legacy character assets are needed.
@@ -109,6 +138,6 @@ python Scripts\CaptureDemo.py --editor "C:\Path\To\UnrealEngine\Engine\Binaries\
 
 ## Current limitations
 
-This deliberately precedes the Composition and mobile milestones. Output is the raw experimental CelLit preview without complete tone mapping, color management, AA, atmospheric scattering, fog, HDR presentation or all UE postprocessing. Some optical edges/secondary normals and roughness estimates are approximate. GI is sampled per frame, secondary-ray materials remain uniform per mesh, and full material graph evaluation at secondary hits is not implemented. Native translucency, Nanite, Substrate, complex dynamic meshes, Android/Quest 3 engine runtime and XR are outside this demo's support envelope. Preview/capture fallback may use stock UE, and full interactive tool coverage is not established. This project has not been packaged or independently tested by a second user/account.
+This deliberately precedes the Composition and mobile milestones. Output is the raw experimental CelLit preview without complete tone mapping, color management, AA, atmospheric scattering, fog, HDR presentation or all UE postprocessing. Some optical edges/secondary normals and roughness estimates are approximate. GI is sampled per frame, secondary-ray materials remain uniform per mesh, and full material graph evaluation at secondary hits is not implemented. Native translucency, Nanite, Substrate, complex dynamic meshes, Android/Quest 3 engine runtime and XR are outside this demo's support envelope. Preview/capture fallback may use stock UE, and full interactive tool coverage is not established. This project has not been packaged or independently tested on another user's machine.
 
 Do not redistribute engine source or editor binaries outside their applicable Unreal Engine licensing permissions. The original project license is in the repository root; the engine assets/runtime remain subject to their own terms.

@@ -2,6 +2,8 @@
 
 An independently developed real-time stylized rendering project.
 
+English | [한국어](README.ko.md)
+
 ## CelLit v0.1 Developer Preview
 
 The next-generation CelLit is an independent renderer integrated with a source-built Unreal Engine, rather than the earlier material/shader plugin. The initial desktop demo showcases direction-group lighting, ray-query shadows, deterministic reflection/refraction, mesh GI and live editor workflows.
@@ -11,6 +13,19 @@ The next-generation CelLit is an independent renderer integrated with a source-b
 [Demo project, engine requirements, controls, screenshots and validation](Demo/README.md)
 
 The new demo targets the specified CelLit UE 5.8.4 engine fork. It is not compatible with a stock Launcher editor and is not yet a packaged release. Modified engine source is maintained separately.
+
+### Platform validation
+
+| Platform | Status |
+|---|---|
+| Windows / D3D12 SM6 | Demo verified |
+| Meta Quest 3 / Vulkan | Core rendering algorithms verified on-device |
+| Quest 3 / Unreal Engine Android | Engine integration planned |
+| OpenXR | Planned |
+
+CelLit's core rendering algorithms, including two-tone shading, hardware ray tracing, reflection, refraction, and mesh GI, have been validated on Meta Quest 3 (Adreno 740) using native Vulkan. Unreal Engine Android and OpenXR integration is planned.
+
+[Quest 3 GPU-rendered images and validation details](Demo/README.md#quest-3-native-vulkan-validation)
 
 ---
 

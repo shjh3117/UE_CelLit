@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "device": "Quest 3",
+  "gpu": "Adreno 740",
+  "android": 14,
+  "backend": "native Vulkan ARM64 shell process",
+  "engine_commit": "ca019b62322db28da9b1cc3cd19d7536bb853e8b",
+  "shader_sha256": "957563a02a3ee13504d3673a73ee08615a17c80e7796b0b1eaa897a3fb62d434",
+  "resolution": [
+    256,
+    144
+  ],
+  "instances": 7,
+  "valid_mesh_gi": 7,
+  "known_hit_distance_cm": 250,
+  "normal_incidence_fresnel": 0.04,
+  "tir": 1,
+  "repeat_float4_buffer_bit_identical": true,
+  "comparisons": {
+    "optics": {
+      "changed_pixels_gt_3": 22617,
+      "mean_absolute_rgb_difference": 18.924163
+    },
+    "gi": {
+      "changed_pixels_gt_3": 22818,
+      "mean_absolute_rgb_difference": 7.933142
+    },
+    "visibility": {
+      "black": 6513,
+      "white": 16305
+    }
+  },
+  "scope": "Native adaptation of CelLit surface shader math, not Unreal Engine Android runtime, APK, OpenXR or headset display validation."
+}
