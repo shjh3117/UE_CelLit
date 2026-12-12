@@ -121,10 +121,10 @@ Light Lab의 광선 가시성 시각화에서는 검은색 픽셀 134,709개와 
 |---|---|
 | Windows / D3D12 SM6 | Unreal Engine 데모 실행 검증 완료 |
 | Meta Quest 3 / Vulkan | 핵심 렌더링 알고리즘 실기기 검증 완료 |
-| Quest 3 / Unreal Engine Android | 엔진 통합 예정 |
-| OpenXR | 개발 예정 |
+| Quest 3 / Unreal Engine Android | 별도 실험 빌드에서 양안 렌더링 확인 |
+| OpenXR | 네이티브 멀티뷰 실험 중 |
 
-Meta Quest 3의 Adreno 740 GPU에서 네이티브 Vulkan을 이용해 CelLit의 투톤 셰이딩, 하드웨어 레이트레이싱, 반사·굴절 및 Mesh GI의 동작을 검증했습니다. Unreal Engine Android 및 OpenXR 통합은 후속 개발 예정입니다.
+Meta Quest 3의 Adreno 740 GPU에서 네이티브 Vulkan을 이용해 CelLit의 투톤 셰이딩, 하드웨어 레이트레이싱, 반사·굴절 및 Mesh GI의 동작을 검증했습니다.
 
 ![Quest 3 실제 GPU 출력: 최종 셰이딩, 광학 효과 비활성화, Mesh GI, 광선 가시성](Screenshots/quest3-native-comparison.png)
 
@@ -140,7 +140,15 @@ Meta Quest 3의 Adreno 740 GPU에서 네이티브 Vulkan을 이용해 CelLit의 
 | 광선 가시성 | 차폐된 검은색 6,513개 / 보이는 흰색 16,305개 픽셀 |
 | 동일 프레임의 float4 출력 버퍼 반복 비교 | 비트 단위 일치 |
 
-[Quest 3 네이티브 검증 결과 JSON](Scripts/quest3-native-results.json). 이 결과는 해당 GPU에서 셰이더 계산의 이식 가능성을 검증한 것이며, 전체 Unreal Engine Android 지원이나 FPS 벤치마크를 의미하지 않습니다. Android 엔진 통합, 데모 APK, 스테레오 렌더링, OpenXR 실행은 아직 검증하지 않았습니다.
+[Quest 3 네이티브 검증 결과 JSON](Scripts/quest3-native-results.json). 이 결과는 해당 GPU에서 셰이더 계산의 이식 가능성을 검증한 것이며, 전체 Unreal Engine Android 지원이나 FPS 벤치마크를 의미하지 않습니다.
+
+### Quest 3에서 진행한 별도 엔진 실험
+
+2026년 12월 12일 기준 [실험용 엔진 커밋](https://github.com/shjh3117/UnrealEngine/commit/879643942c188b21facfb59392eb85b8f2d42472)으로 Android APK를 빌드했습니다. Quest 3에서 양안 표면 ID 기록과 네이티브 멀티뷰 후처리 실행을 확인했습니다. 위의 Windows 데모는 설치 안내에 명시한 엔진 커밋을 사용합니다.
+
+- 고정 포비티드 렌더링(FFR)을 끈 상태에서 1×1, 4×4, 적응형 설정은 표본의 표면 ID가 일치했습니다. 2×2에서는 래스터에만 기록된 표본이 1개 있었습니다.
+- FFR Medium에서는 ID가 다른 표본 3개와 래스터에만 기록된 표본 65개가 발견됐습니다.
+- 협력형 셰이딩은 빌드까지 확인했습니다. Quest에서 양안 HDR 결과와 성능은 아직 검증하지 않았습니다.
 
 ## 재현 및 에셋 재생성
 

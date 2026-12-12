@@ -101,10 +101,10 @@ The Light Lab ray visibility view contained 134,709 black and 318,655 white pixe
 |---|---|
 | Windows / D3D12 SM6 | Unreal Engine demo verified |
 | Meta Quest 3 / Vulkan | Core rendering algorithms verified on-device |
-| Quest 3 / Unreal Engine Android | Engine integration planned |
-| OpenXR | Planned |
+| Quest 3 / Unreal Engine Android | Stereo rendering observed in a separate experimental build |
+| OpenXR | Native multiview experiments in progress |
 
-CelLit's core rendering algorithms, including two-tone shading, hardware ray tracing, reflection, refraction, and mesh GI, have been validated on Meta Quest 3 (Adreno 740) using native Vulkan. Unreal Engine Android and OpenXR integration is planned.
+CelLit's core rendering algorithms, including two-tone shading, hardware ray tracing, reflection, refraction, and mesh GI, have been validated on Meta Quest 3 (Adreno 740) using native Vulkan.
 
 ![Actual Quest 3 GPU output: final shading, optics disabled, mesh GI and ray visibility](Screenshots/quest3-native-comparison.png)
 
@@ -120,7 +120,15 @@ CelLit's core rendering algorithms, including two-tone shading, hardware ray tra
 | Ray visibility | 6,513 occluded black / 16,305 visible white pixels |
 | Repeated float4 output buffer | Bit-identical |
 
-[Quest 3 native test results](Scripts/quest3-native-results.json). These results demonstrate shader portability on the tested GPU, not full Unreal Engine Android support or a frame-rate benchmark. The current Android engine integration, demo APK, stereo rendering and OpenXR remain unverified.
+[Quest 3 native test results](Scripts/quest3-native-results.json). These results demonstrate shader portability on the tested GPU, not full Unreal Engine Android support or a frame-rate benchmark.
+
+### Separate Quest 3 engine experiment
+
+As of December 12, 2026, an Android APK built from the [experimental engine revision](https://github.com/shjh3117/UnrealEngine/commit/879643942c188b21facfb59392eb85b8f2d42472) recorded surface IDs for both eyes and ran native multiview postprocessing on Quest 3. Use the engine revision in the setup instructions for the Windows demo.
+
+- With fixed foveated rendering (FFR) off, sampled surface IDs matched at 1×1, 4×4 and adaptive rates. At 2×2, one sample had only a raster ID.
+- At FFR Medium, three samples had mismatched IDs and 65 had only raster IDs.
+- Cooperative shading compiled. Stereo HDR equivalence and performance still need on-device testing.
 
 ## Reproduce and regenerate
 
